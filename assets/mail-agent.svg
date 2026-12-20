@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="368" viewBox="0 0 1200 368" role="img" aria-labelledby="title desc">
+<title id="title">Mail Agent</title>
+<desc id="desc">Поиск договорённостей в деловой переписке.</desc>
+<defs>
+  <linearGradient id="base" x2="1" y2=".15"><stop stop-color="#0a192c"/><stop offset="1" stop-color="#102e43"/></linearGradient>
+  <radialGradient id="halo"><stop stop-color="#23858a" stop-opacity=".44"/><stop offset="1" stop-color="#23858a" stop-opacity="0"/></radialGradient>
+  <pattern id="grid" width="46" height="46" patternUnits="userSpaceOnUse"><path d="M46 0H0V46" fill="none" stroke="#36576b" opacity=".65"/></pattern>
+</defs>
+<rect width="1200" height="368" fill="url(#base)"/>
+<rect width="1200" height="368" fill="url(#grid)"/>
+<ellipse cx="935" cy="183" rx="310" ry="238" fill="url(#halo)"/>
+<g font-family="Segoe UI,Arial,sans-serif">
+ <g font-size="21" font-weight="600" letter-spacing="2.5">
+  <text x="51" y="58" fill="#86e6d6">03</text>
+  <path d="M100 50H150" stroke="#48748a" stroke-width="2"/>
+  <text x="173" y="58" fill="#a8c0d2">ENTERPRISE AI</text>
+ </g>
+ <text x="47" y="148" fill="#f3f7ff" font-size="76" font-weight="700" letter-spacing="-2">Mail Agent</text>
+ <g font-weight="600" font-size="37" letter-spacing="-.6" fill="#86e6d6">
+  <text x="51" y="210">Поиск договорённостей</text>
+  <text x="51" y="256">в деловой переписке</text>
+ </g>
+ <path d="M52 289H612" stroke="#45687e" stroke-width="1.5"/>
+ <text x="51" y="331" fill="#b6cadd" font-size="24">Поиск писем   ·   Сверка сроков   ·   Отчёты</text>
+</g>
+<g transform="translate(962 184) scale(1.27)"><path d="M-154 -90h12m-6 -6v12" fill="none" stroke="#4a788e" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/><path d="M142 -90h12m-6 -6v12" fill="none" stroke="#4a788e" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/><path d="M-154 90h12m-6 -6v12" fill="none" stroke="#4a788e" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/><path d="M142 90h12m-6 -6v12" fill="none" stroke="#4a788e" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/><rect x="-119" y="-76" width="150" height="101" rx="9" fill="#102d43" stroke="#49748b" stroke-width="3"/><path d="M-116 -70 l72 46.46 72 -46.46" fill="none" stroke="#49748b" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><rect x="-79" y="-43" width="150" height="101" rx="9" fill="#163e55" stroke="#a2bed1" stroke-width="3"/><path d="M-76 -37 l72 46.46 72 -46.46" fill="none" stroke="#a2bed1" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/><circle cx="62" cy="20" r="53" fill="#102d43" stroke="#86e6d6" stroke-width="5"/><path d="M101 59l26 26" fill="none" stroke="#86e6d6" stroke-width="10" stroke-linejoin="round" stroke-linecap="round"/><path d="M62 -13V20l20 9" fill="none" stroke="#86e6d6" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/></g>
+</svg>
